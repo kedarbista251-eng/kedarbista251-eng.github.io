@@ -11,6 +11,7 @@
   <meta property="og:description" content="B.Tech CSE @ NIT Rourkela · Full-Stack & AI Developer · Competitive Programmer" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kedarbista251-eng.github.io/" />
+  <meta property="og:image" content="https://kedarbista251-eng.github.io/assets/kedar-portrait.jpg" />
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,7 +45,13 @@
     <!-- Hero -->
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-text reveal">
-        <p class="eyebrow mono">~/kedarbista251 <span class="caret" aria-hidden="true"></span></p>
+        <div class="hero-id">
+          <picture>
+            <source srcset="assets/kedar-avatar.webp" type="image/webp" />
+            <img class="avatar" src="assets/kedar-avatar.jpg" alt="Portrait of Kedar Bista" width="64" height="64" />
+          </picture>
+          <p class="eyebrow mono">~/kedarbista251 <span class="caret" aria-hidden="true"></span></p>
+        </div>
         <h1 id="hero-title">Kedar Bista</h1>
         <p class="headline">B.Tech CSE Student at NIT Rourkela <span class="sep">/</span> Full-Stack &amp; AI Developer <span class="sep">/</span> Competitive Programmer</p>
         <p class="lede">I build real-world full-stack web apps, Python automation tools, and AI-driven systems — and I'm working toward building foundational technology from the silicon up.</p>
@@ -113,14 +120,22 @@
           <p>Right now I'm actively preparing for <strong>Google Summer of Code 2027</strong>, software engineering, cloud and cybersecurity internships, and future graduate research in Computer Science.</p>
           <p>My long-term vision is to build foundational technology — including founding a <strong>semiconductor and RAM manufacturing company</strong>.</p>
         </div>
-        <dl class="facts reveal">
-          <div class="fact"><dt>Education</dt><dd>B.Tech CSE, NIT Rourkela</dd></div>
-          <div class="fact"><dt>CGPA</dt><dd>8.57</dd></div>
-          <div class="fact"><dt>Based in</dt><dd>Rourkela, Odisha, India</dd></div>
-          <div class="fact"><dt>From</dt><dd>Nepal</dd></div>
-          <div class="fact"><dt>Focus</dt><dd>Full-stack · AI systems · CP</dd></div>
-          <div class="fact"><dt>Open to</dt><dd>SWE / Cloud / Security internships</dd></div>
-        </dl>
+        <div class="about-side reveal">
+          <figure class="portrait">
+            <picture>
+              <source srcset="assets/kedar-portrait.webp" type="image/webp" />
+              <img src="assets/kedar-portrait.jpg" alt="Kedar Bista standing outdoors in front of green hills" width="640" height="800" loading="lazy" decoding="async" />
+            </picture>
+          </figure>
+          <dl class="facts">
+            <div class="fact"><dt>Education</dt><dd>B.Tech CSE, NIT Rourkela</dd></div>
+            <div class="fact"><dt>CGPA</dt><dd>8.57</dd></div>
+            <div class="fact"><dt>Based in</dt><dd>Rourkela, Odisha, India</dd></div>
+            <div class="fact"><dt>From</dt><dd>Nepal</dd></div>
+            <div class="fact"><dt>Focus</dt><dd>Full-stack · AI systems · CP</dd></div>
+            <div class="fact"><dt>Open to</dt><dd>SWE / Cloud / Security internships</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
