@@ -650,7 +650,8 @@ a.writing-item:hover .writing-arrow { color: var(--text); transform: translate(2
     align-items: stretch;
     gap: 2px;
     padding: 10px 16px 16px;
-    background: hsl(240 6% 5% / 0.97);
+    background: var(--bg);
+    box-shadow: 0 24px 40px -20px hsl(0 0% 0% / 0.8);
     border-bottom: 1px solid var(--border);
     transform: translateY(-8px);
     opacity: 0;
@@ -662,6 +663,8 @@ a.writing-item:hover .writing-arrow { color: var(--text); transform: translate(2
   .nav-links .nav-cta { margin: 6px 0 0; text-align: center; }
   .hero { padding-top: 48px; }
   .hero-actions .btn { flex: 1 1 auto; }
+  .filters { flex-wrap: wrap; width: auto; border-radius: 14px; }
+  .filter { flex: 1 1 auto; }
 }
 
 @media (min-width: 640px) {
